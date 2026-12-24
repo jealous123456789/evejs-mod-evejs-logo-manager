@@ -5,7 +5,7 @@
     "name": "普罗旺斯煎饼果子"
   },
   "category": "工具",
-  "changelog": "适配261130.2服务端",
+  "changelog": "适配261223.2服务端",
   "conflicts": [],
   "delisted": false,
   "description": "在本地网页里上传图片，替换 EVE 联盟及军团图标；支持拖拽/缩放裁剪、自适应，预览、恢复默认、备份和客户端缓存清理。当前版本仅联盟图标。",
@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-evejs-logo-manager/releases/download/v1.1.1/evejs-logo-manager-1.1.1.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-evejs-logo-manager/releases/download/v1.1.2/evejs-logo-manager-1.1.2.zip"
     }
   ],
   "evejsVersions": [
@@ -23,7 +23,8 @@
     "261115.x",
     "261125.x",
     "261126.x",
-    "261130.x"
+    "261130.x",
+    "261223.x"
   ],
   "featured": false,
   "highlights": [
@@ -39,7 +40,7 @@
   ],
   "history": [],
   "id": "evejs-logo-manager",
-  "publishedAt": "2026-12-01",
+  "publishedAt": "2026-12-24",
   "readme": [
     "联盟及军团图标管理器是一个运行在游戏服务端进程里的本机网页工具。启用模组、重启服务器及客户端后，用浏览器打开 `http://127.0.0.1:26009/` 就能管理联盟及军团图标，不需要手动复制文件，也不修改服务端源码。同时，模组在联盟及军团页面右上角设置小按钮激活。",
     "上传图片后，网页会自动裁剪成正方形并转成 PNG，写入图床使用的 32 / 64 / 128 / 256 / 512 / 1024 六个尺寸。建筑和主权标志通常很快刷新；舰船上的联盟标志是客户端 SOF 贴花，需要清除客户端缓存并完全重启客户端后才会更新，网页里提供了对应的一键清理按钮。",
@@ -47,8 +48,8 @@
   ],
   "repo": "https://github.com/jealous123456789/evejs-mod-evejs-logo-manager",
   "requiresRestart": true,
-  "sha256": "0fcb6e46dc823e02991d694f1342eb7b5d83b472f7e55b4a0690840bf76dfc13",
-  "sizeBytes": 77315,
+  "sha256": "08c1140d893a36c278809937e6320d2a8c7abd2d8ecf660aff3e549d8f4bc8fa",
+  "sizeBytes": 83374,
   "tags": [
     "自定义图标",
     "logo",
@@ -56,5 +57,5 @@
     "网页",
     "图标"
   ],
-  "version": "1.1.1"
+  "version": "1.1.2"
 }
